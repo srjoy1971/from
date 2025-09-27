@@ -1,0 +1,77 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #c0b0b0;
+}
+
+.joy {
+  width: 350px;
+  margin: 50px auto;
+  padding: 20px;
+  background: #a7adbc;
+  border-radius: 10px;
+  box-shadow: 0 0 15px #2613b8;
+}
+
+.joy h2 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #000000;
+}
+
+.form-group {
+  margin-bottom: 15px;
+}
+
+label {
+  display: block;
+  margin-bottom: 6px;
+  font-weight: bold;
+  color: #333;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="password"],
+input[type="number"],
+input[type="date"],
+input[type="file"] {
+  width: 100%;
+  padding: 8px;
+  border: 2px solid #3e19ac;
+  border-radius: 6px;
+  box-sizing: border-box;
+}
+
+input[type="radio"],
+input[type="checkbox"] {
+  margin-right: 6px;
+}
+
+.form-buttons {
+  display: flex;
+  justify-content: space-between;
+}
+
+input[type="submit"],
+input[type="reset"] {
+  width: 48%;
+  padding: 10px;
+  background: #4CAF50;
+  color: rgb(0, 0, 0);
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+input[type="reset"] {
+  background: #f44336;
+}
+
+input[type="submit"]:hover {
+  background: #45a049;
+}
+
+input[type="reset"]:hover {
+  background: #d73833;
+}
